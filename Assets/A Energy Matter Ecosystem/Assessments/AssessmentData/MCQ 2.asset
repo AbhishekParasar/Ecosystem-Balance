@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3d3dd1268a64a8d43ac8de41c4fa6ae4, type: 3}
+  m_Name: MCQ 2
+  m_EditorClassIdentifier: 
+  prompt: Q3. What returns nutrients to the soil?
+  points: 1
+  options:
+  - Sunlight
+  - Animals
+  - Decomposers
+  - Carbon dioxide
+  correctIndex: 2
+  shuffleOptions: 0
+  questionVO: {fileID: 8300000, guid: efc3df6543dd74645b29987e2db64e63, type: 3}
+  optionVO:
+  - {fileID: 8300000, guid: 39a9f22981b5b4641baa2c14f6705e1d, type: 3}
+  - {fileID: 8300000, guid: 079b168ed568ab84387e7109493acf5f, type: 3}
+  - {fileID: 8300000, guid: 293f60dc85805b74f93c6d2191af5d20, type: 3}
+  - {fileID: 8300000, guid: ad18fe3123f37a04fa941fb61c4fe6d3, type: 3}

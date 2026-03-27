@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 169f7b4d010e4e24f940f0bfa90c1d9c, type: 3}
+  m_Name: TF 2
+  m_EditorClassIdentifier: 
+  prompt: Q6. Decomposers help recycle matter.
+  points: 1
+  answerTrue: 1
+  questionVO: {fileID: 8300000, guid: 950319f549c4ca64282d838ffe6dcf68, type: 3}
+  trueHoverVO: {fileID: 8300000, guid: 52daf46541ad4854fbf25c62d3139269, type: 3}
+  falseHoverVO: {fileID: 8300000, guid: 7839bbef206ef414690d0f2e218ddc4f, type: 3}
+  clickVO: {fileID: 0}
